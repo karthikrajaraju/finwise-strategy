@@ -1,4 +1,4 @@
-# FinWise, A Product-Led Growth Strategy
+# FinWise, A Product-Led Growth Strategy, by Karthikraja Raju
 
 > _(one-line growth thesis)_
 

@@ -13,7 +13,13 @@ FinWise's biggest problem is trial-to-paid activation. Only 2% of trials convert
 
 _Working notes: Evidence: Only 2% of trials convert, and that rate stays between 1.87% and 2.08% in every month of the data.
 Visit → trial swings from 3.4% to 11.2%, yet paid customers simply track trial volume. Top-of-funnel gains don't compound.
-Engagement rose a lot while conversion stayed flat. Modeling usage went from 11% to 58% and sessions per user from 3 to 9. Pattern that surprised me: _(not filled in)_ Biggest drop-off: _(not filled in)_. Against the data: _(not filled in)_. What the data told me: Activation is the biggest problem based on the data. Hypothesis is based on the data_
+Engagement rose a lot while conversion stayed flat. Modeling usage went from 11% to 58% and sessions per user from 3 to 9. Pattern that surprised me: Drop-off mapped to the funnel
+The biggest drop-off, trial → paid at 98%, sits in the Activation → Conversion stage. People are acquired and start a trial, but they never reach enough value to pay.
+
+The pattern that surprised me most, and why
+Trial → paid stays locked between 1.87% and 2.08% for 13 months straight, even as engagement climbed sharply. Modeling usage rose from 11% to 58% and sessions per user from 3 to 9.
+
+That surprised me because more engagement usually lifts conversion. Here users are doing more inside the trial, yet the same 2% pay every month. So the features people are using during the trial are not the moment that makes them decide to pay. Growing visits or trials alone won't fix that. The real lever is finding and delivering the true Aha moment that turns a trial user into a buyer. Biggest drop-off: Activation. Against the data: _(not filled in)_. What the data told me: Activation is the biggest problem based on the data. Hypothesis is based on the data_
 
 _____
 

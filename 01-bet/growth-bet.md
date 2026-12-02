@@ -4,25 +4,33 @@
 
 ## Growth hypothesis
 
-_FinWise's biggest growth problem, and the bet you'd test first as IF, THEN, BECAUSE._
+FinWise's biggest problem is trial-to-paid activation. Only 2% of trials convert, so 98 of every 100 paid sign-ups are wasted spend. That's why more acquisition budget no longer moves growth. The 60% annual churn is the second leak, but fixing conversion first gives you the most leverage.
 
-- **IF:** _the change you'd make._
-- **THEN:** _the metric that moves, and by how much._
-- **BECAUSE:** _the assumption behind it._
-- **MEASURED WITH:** _the method, timeframe, primary metric and guardrail._
+- **IF:** we guide every trial user to import their own financial data and build a first cash-flow model in their first session,
+- **THEN:** trial-to-paid conversion WILL increase from 2% to 3%,
+- **BECAUSE:** small-business owners only see FinWise's value once it shows their own numbers, not sample data,
+- **MEASURED WITH:** an A/B test on new trials over 6 weeks. Trial-to-paid is the primary metric, and trial sign-up rate and first-session drop-off are the guardrails.
 
-_Working notes: your evidence, the pattern that surprised you, the biggest drop-off stage, and what the data told you._
+_Working notes: Evidence: Only 2% of trials convert, and that rate stays between 1.87% and 2.08% in every month of the data.
+Visit → trial swings from 3.4% to 11.2%, yet paid customers simply track trial volume. Top-of-funnel gains don't compound.
+Engagement rose a lot while conversion stayed flat. Modeling usage went from 11% to 58% and sessions per user from 3 to 9. Pattern that surprised me: _(not filled in)_ Biggest drop-off: _(not filled in)_. Against the data: _(not filled in)_. What the data told me: Activation is the biggest problem based on the data. Hypothesis is based on the data_
 
 _____
 
 ## The bet
 
-_Where you focus, and what you're deliberately NOT doing._
+Activation inside the reverse trial. We'll get every trial user to import their own financial data and see a model built on their real numbers in the first session. A 2% conversion rate means fixing this stage multiplies every dollar already spent on acquisition.
+
+**Not doing:** Not increasing paid acquisition spend, because more trials just leak at the same 98% rate.
+Not working on retention or churn yet, even at 60%, because there's little to retain until more trials convert.
+Not building referral loops or changing pricing for now, because both depend on more users first reaching the Aha moment.
 
 _____
 
 ## Growth loop
 
-_The growth loop you'd test first, and why._
+**Loop type:** Collaboration
+
+FinWise's biggest problem is activation, since 98% of trials never pay. A collaboration loop has trial users invite their accountant or bookkeeper. That makes the trial more valuable, so it lifts conversion, and each accountant brings in new high-intent clients. Content-driven and referral loops would only add more trials to a funnel that already leaks, and referral needs a large base of happy paying users that FinWise doesn't have yet.
 
 _____
